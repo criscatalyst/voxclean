@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxclean"
+version = "0.1.0"
+description = "Studio-grade voice cleanup that runs on your machine: high-pass, denoise, leveler, compressor, -14 LUFS."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Cris Capasso"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "soundfile", "numba"]
+keywords = ["audio", "voice", "podcast", "loudness", "denoise", "leveler", "video"]
+
+[project.urls]
+Homepage = "https://github.com/criscatalyst/voxclean"
+
+[project.scripts]
+voxclean = "voxclean:main"
+
+[tool.setuptools]
+py-modules = ["voxclean"]

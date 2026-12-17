@@ -1,0 +1,11 @@
+# private lab: reference pairs, API scripts, notes
+lab/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+*.wav
+*.flac
+*_voxclean.*
+.DS_Store
